@@ -1,0 +1,41 @@
+year,station,vegetation_type,vegetation_coverage_pct,latitude_deg_n,longitude_deg_e,elevation_m,alt_reported,alt_cm,censor_lower_bound_cm,alt_status,alt_method,source_table,station_metadata_source,source_doi
+2011,AS20,alpine steppe,20,34.085,92.345,4817,220,220,,reported_at_sensor_limit,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2011,AM25,alpine meadow,25,34.087,92.339,4769,190,190,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2011,AM30,alpine meadow,30,34.089,92.335,4760,184,184,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2011,AM50,alpine meadow,50,34.087,92.341,4779,178,178,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2011,ASM72,alpine swamp meadow,72,34.086,92.343,4795,176,176,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2012,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2012,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2012,AM30,alpine meadow,30,34.089,92.335,4760,191,191,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2012,AM50,alpine meadow,50,34.087,92.341,4779,184,184,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2012,ASM72,alpine swamp meadow,72,34.086,92.343,4795,183,183,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2013,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2013,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2013,AM30,alpine meadow,30,34.089,92.335,4760,194,194,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2013,AM50,alpine meadow,50,34.087,92.341,4779,195,195,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2013,ASM72,alpine swamp meadow,72,34.086,92.343,4795,188,188,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2014,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2014,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2014,AM30,alpine meadow,30,34.089,92.335,4760,194,194,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2014,AM50,alpine meadow,50,34.087,92.341,4779,196,196,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2014,ASM72,alpine swamp meadow,72,34.086,92.343,4795,193,193,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2015,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2015,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2015,AM30,alpine meadow,30,34.089,92.335,4760,192,192,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2015,AM50,alpine meadow,50,34.087,92.341,4779,197,197,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2015,ASM72,alpine swamp meadow,72,34.086,92.343,4795,169,169,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2016,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2016,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2016,AM30,alpine meadow,30,34.089,92.335,4760,198,198,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2016,AM50,alpine meadow,50,34.087,92.341,4779,202,202,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2016,ASM72,alpine swamp meadow,72,34.086,92.343,4795,196,196,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2017,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2017,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2017,AM30,alpine meadow,30,34.089,92.335,4760,202,202,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2017,AM50,alpine meadow,50,34.087,92.341,4779,205,205,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2017,ASM72,alpine swamp meadow,72,34.086,92.343,4795,198,198,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2018,AS20,alpine steppe,20,34.085,92.345,4817,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2018,AM25,alpine meadow,25,34.087,92.339,4769,>220,,220,right_censored,deepest temperature probe as lower bound,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2018,AM30,alpine meadow,30,34.089,92.335,4760,212,212,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2018,AM50,alpine meadow,50,34.087,92.341,4779,208,208,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003
+2018,ASM72,alpine swamp meadow,72,34.086,92.343,4795,205,205,,reported,temperature-derived 0 C isotherm depth,Table 3 and Sect. 3.1,Tables 1-2,https://doi.org/10.1016/j.accre.2023.03.003

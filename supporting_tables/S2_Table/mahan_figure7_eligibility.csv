@@ -1,0 +1,12 @@
+year,figure7_alt_cm_approx,graphic_reading_margin_cm,bar_center_x_px,bar_top_y_px,source,has_exact_prior_alt,antecedent_paired_days,primary_exclusion_reason,eligible
+2010,120.12635811802156,0.6833031174742875,374.0,240.5,published_bar,False,,exact_prior_Figure_7_ALT_missing,False
+2011,107.23130919540591,0.4138108982951028,527.5,291.5,published_bar,True,92.0,,True
+2012,123.16048727628409,0.4339807392068228,680.5,228.5,published_bar,True,92.0,,True
+2013,125.18324004845908,0.6897062415732255,834.5,220.5,published_bar,True,0.0,antecedent_JJA_10_cm_water_coverage_insufficient,False
+2014,,,,,stated_gap_in_figure_caption,True,0.0,target_ALT_not_plotted,False
+2015,150.2148056041247,0.5435869496349487,1140.5,121.5,published_bar,False,0.0,exact_prior_Figure_7_ALT_missing,False
+2016,125.18324004845908,0.6897062415732255,1293.5,220.5,published_bar,True,92.0,,True
+2017,124.17186366237158,0.6884256167534265,1447.5,224.5,published_bar,True,92.0,,True
+2018,126.19461643454656,0.4378226136662054,1600.5,216.5,published_bar,True,92.0,,True
+2019,132.2628747510716,0.4455063625849566,1753.5,192.5,published_bar,True,87.0,,True
+2020,138.3311330675966,0.558634291267487,1907.5,168.5,published_bar,True,92.0,,True

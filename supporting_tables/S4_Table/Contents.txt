@@ -1,0 +1,1 @@
+Validation scores on shared targets, including fold and site results, precipitation timing and site omission. Lower RMSE is better.

@@ -1,0 +1,1 @@
+Training-fit coefficients and diagnostics. Conditional OLS/WLS precision assumes independent errors. The ridge rows report coefficients and fit diagnostics with no classical null tests.

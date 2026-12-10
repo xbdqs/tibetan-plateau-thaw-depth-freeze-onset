@@ -1,0 +1,6 @@
+primary_exclusion_reason,at_start,excluded_at_stage,retained_after_stage
+no_fixed_shallow_layer,92,24,68
+fixed_layer_not_10_cm,68,17,51
+antecedent_JJA_10_cm_VWC_unavailable_after_screen,51,15,36
+target_JJA_weather_missing,36,0,36
+exact_prior_Figure_7_ALT_missing,36,0,36

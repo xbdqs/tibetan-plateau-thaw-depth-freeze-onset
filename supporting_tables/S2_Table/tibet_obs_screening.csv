@@ -1,0 +1,11 @@
+﻿protocol,region,candidates,common_cohort,event_with_water,event_without_water,matching_water_available,thermal_status_gap_before_confirmed_cold_run,thermal_status_no_autumn_temperature,thermal_status_no_run_full_window,thermal_status_no_run_with_missing_days,thermal_status_observed_transition,water_eligible_thermal_status_gap_before_confirmed_cold_run,water_eligible_thermal_status_no_autumn_temperature,water_eligible_thermal_status_no_run_full_window,water_eligible_thermal_status_no_run_with_missing_days,water_eligible_thermal_status_observed_transition
+band_0p2_run_7,Ali,31,14,14,7,20,4,5,0,1,21,0,5,0,1,14
+band_0p2_run_7,Maqu,162,73,75,42,90,10,22,2,11,117,4,2,1,8,75
+band_0p2_run_7,Naqu,40,8,8,15,18,7,8,0,2,23,1,8,0,1,8
+band_0p2_run_7,Shiquanhe,108,53,53,28,65,13,7,1,6,81,2,4,0,6,53
+band_0p2_run_7,all,341,148,150,92,193,34,42,3,20,242,7,19,1,16,150
+band_1p0_run_7,Ali,31,14,14,7,20,4,5,0,1,21,0,5,0,1,14
+band_1p0_run_7,Maqu,162,73,73,39,90,10,22,7,11,112,4,2,3,8,73
+band_1p0_run_7,Naqu,40,8,8,15,18,7,8,0,2,23,1,8,0,1,8
+band_1p0_run_7,Shiquanhe,108,53,53,28,65,13,7,1,6,81,2,4,0,6,53
+band_1p0_run_7,all,341,148,148,89,193,34,42,8,20,237,7,19,3,16,148

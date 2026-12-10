@@ -1,0 +1,127 @@
+﻿cohort,station,network_or_region,latitude_deg_n,longitude_deg_e,eligible_annual_records,eligible_freeze_site_years,eligible_summer_water_site_years
+Corridor,AD1,Amduo,32.3910333,91.7153667,20,,
+Corridor,AD2,Amduo,32.3095,91.58151666666667,20,,
+Corridor,AMD1,Amduo,32.40355,91.74895,20,,
+Corridor,BD1,Budongquan,35.5518333,93.963333,20,,
+Corridor,BL1,Beiluhe Basin,34.82945278,92.93257778,20,,
+Corridor,BL10,Beiluhe Basin,34.8274,92.9281,20,,
+Corridor,BL11,Beiluhe Basin,34.824616666666664,92.92448333333333,20,,
+Corridor,BL12,Beiluhe Basin,34.82335,92.92385,20,,
+Corridor,BL2,Beiluhe Basin,34.83301111111111,92.93132222222222,20,,
+Corridor,BL3,Beiluhe Basin,34.832188888888886,92.93015833333334,20,,
+Corridor,BL4,Beiluhe Basin,34.85413888888889,92.93952777777778,20,,
+Corridor,BL5,Beiluhe Basin,34.853972222222225,92.9396111111111,20,,
+Corridor,BL6,Beiluhe Basin,34.843672222222224,92.94455,20,,
+Corridor,BL7,Beiluhe Basin,34.84258333333333,92.94416666666666,20,,
+Corridor,BL8,Beiluhe Basin,34.81633333333333,92.92058333333334,20,,
+Corridor,BL9,Beiluhe Basin,34.808,92.91536111111111,20,,
+Corridor,CM2,Chumaerhe,35.22277,93.52668,20,,
+Corridor,CM3,Xieshuihe,35.5021833,93.7259833,20,,
+Corridor,CM5,Chumaerhe,35.3639833,93.4465167,20,,
+Corridor,CM6,Chumaerhe,35.3636167,93.4445667,20,,
+Corridor,CM7,Wudaoliang,35.2774167,93.2218167,20,,
+Corridor,FH1,Fenghuoshan,34.67992,92.91628,20,,
+Corridor,FH2,Fenghuoshan,34.67243333333333,92.8986,20,,
+Corridor,FH3,Fenghuoshan,34.61043333333333,92.78233333333333,20,,
+Corridor,HR3,Honglianghe,35.0681833,93.02865,20,,
+Corridor,KL1,Kaixinling,34.0113,92.33985,20,,
+Corridor,KL3,Kaixinling,33.95575,92.33975,20,,
+Corridor,KLS-1,Kunlun Mt.,35.6511,94.06381666666667,20,,
+Corridor,KM2,Kunlunshan,35.6171,94.05145,20,,
+Corridor,KXL1,Kaixinling,33.956966666666666,92.34966666666666,20,,
+Corridor,QSH-1,Qingshuihe,35.46245,93.62911666666666,20,,
+Corridor,QSH-2,Qingshuihe,35.44396666666667,93.61435,20,,
+Corridor,QSH-3,Qingshuihe,35.43545,93.60403333333333,20,,
+Corridor,TEM1,Touerjiushan,32.612716666666664,91.85676666666667,20,,
+Corridor,TG1,Tanggulashan,32.707633,91.87705,20,,
+Corridor,TG2,Tanggulashan,33.30368333333333,91.87488333333333,20,,
+Corridor,TG3,Tanggulashan,33.071466666666666,91.75246666666666,20,,
+Corridor,TG4,Tanggulashan,33.010666666666665,91.66328333333334,20,,
+Corridor,TGB1,Tanggulashan,33.0984,91.8988667,20,,
+Corridor,TJ1,Touerjiushan,32.50775,91.53408333333333,20,,
+Corridor,TJ2,Touerjiushan,32.39476666666667,91.6205,20,,
+Corridor,TM1,Touerjiushan,32.486317,91.8269,20,,
+Corridor,TT1,Buquhe,33.773266666666665,92.23443333333333,20,,
+Corridor,WD1,Wudaoliang,35.222766666666665,93.08196666666667,20,,
+Corridor,WD2,Kekexili,35.14055,93.03972,20,,
+Corridor,WD3,wudaoliang,35.20426666666667,93.11151666666666,20,,
+Corridor,WD4,Wudaoliang,35.2042667,93.1115167,20,,
+Corridor,WL1,Wuli,34.481883333333336,92.726,20,,
+Corridor,WQ1,Wenquang,33.46865,91.93935,20,,
+Corridor,WQ2,Wenquang,33.3979,91.94588333333333,20,,
+Corridor,XDT-1,Xidatan,35.7158,94.08478333333333,20,,
+Corridor,XSH-1,Xieshuihe,35.520066666666665,93.76381666666667,20,,
+Corridor,XSH-2,Xieshuihe,35.51883333333333,93.75916666666667,20,,
+Corridor,YM1,Yamaerhe,34.57573333333333,92.74378333333334,20,,
+Zhao,Ch06,Zhao,35.62,94.06,9,,
+Mahan,Mahan,Mahan,35.733333333333334,103.96666666666667,7,,
+Zhao,QT01,Zhao,35.14,93.04,9,,
+Zhao,QT05,Zhao,33.96,92.34,5,,
+Zhao,QT08,Zhao,35.22,93.08,6,,
+Zhao,QT09,Zhao,35.72,94.13,7,,
+Kaixinling,AM25,Kaixinling,34.087,92.339,0,,
+Kaixinling,AM30,Kaixinling,34.089,92.335,7,,
+Kaixinling,AM50,Kaixinling,34.087,92.341,7,,
+Kaixinling,AS20,Kaixinling,34.085,92.345,0,,
+Kaixinling,ASM72,Kaixinling,34.086,92.343,7,,
+Tibet-Obs,CST01,Maqu,33.886,102.142,,3,4
+Tibet-Obs,CST02,Maqu,33.677,102.14,,3,4
+Tibet-Obs,CST03,Maqu,33.903,101.973,,2,3
+Tibet-Obs,CST04,Maqu,33.768,101.733,,3,6
+Tibet-Obs,CST05,Maqu,33.677,101.891,,2,3
+Tibet-Obs,NST01,Maqu,33.888,102.143,,7,8
+Tibet-Obs,NST02,Maqu,33.883,102.144,,3,3
+Tibet-Obs,NST03,Maqu,33.765,102.116,,7,7
+Tibet-Obs,NST04,Maqu,33.629,102.059,,2,3
+Tibet-Obs,NST05,Maqu,33.633,102.062,,4,4
+Tibet-Obs,NST06,Maqu,34.006,102.283,,6,7
+Tibet-Obs,NST07,Maqu,33.985,102.362,,7,7
+Tibet-Obs,NST08,Maqu,33.97,102.61,,3,5
+Tibet-Obs,NST09,Maqu,33.909,102.552,,7,7
+Tibet-Obs,NST10,Maqu,33.867,102.575,,1,2
+Tibet-Obs,NST11,Maqu,33.691,102.479,,4,4
+Tibet-Obs,NST12,Maqu,33.652,102.483,,0,1
+Tibet-Obs,NST13,Maqu,34.03,101.944,,5,5
+Tibet-Obs,NST14,Maqu,33.925,102.131,,3,3
+Tibet-Obs,NST15,Maqu,33.855,101.893,,0,1
+Tibet-Obs,NST21,Maqu,33.892,102.166,,0,0
+Tibet-Obs,NST22,Maqu,33.909,102.136,,0,0
+Tibet-Obs,NST24,Maqu,33.999,102.137,,0,1
+Tibet-Obs,NST25,Maqu,34.015,101.997,,1,1
+Tibet-Obs,NST31,Maqu,33.704,101.926,,0,0
+Tibet-Obs,NST32,Maqu,33.656,101.842,,0,1
+Tibet-Obs,East,Naqu,31.367,91.917,,0,0
+Tibet-Obs,Kema,Naqu,31.272,92.11,,1,2
+Tibet-Obs,MS,Naqu,31.226,91.783,,2,5
+Tibet-Obs,NQ,Naqu,31.369,91.899,,3,4
+Tibet-Obs,NQ01,Naqu,31.326,91.829,,0,1
+Tibet-Obs,NQ02,Naqu,31.309,91.82,,0,1
+Tibet-Obs,NQ03,Naqu,31.278,91.789,,0,1
+Tibet-Obs,NQ04,Naqu,31.257,91.804,,0,0
+Tibet-Obs,North,Naqu,31.379,91.869,,0,0
+Tibet-Obs,South,Naqu,31.317,91.867,,0,0
+Tibet-Obs,West,Naqu,31.343,91.821,,2,4
+Tibet-Obs,Ali,Ali,33.39058,79.70346,,1,3
+Tibet-Obs,Ali01,Ali,33.43486,79.74557,,3,5
+Tibet-Obs,Ali02,Ali,33.45737,79.6287,,5,6
+Tibet-Obs,Ali03,Ali,33.45627,79.63216,,5,6
+Tibet-Obs,SQ01,Shiquanhe,32.49697,80.06141,,3,4
+Tibet-Obs,SQ02,Shiquanhe,32.50278,80.02773,,4,4
+Tibet-Obs,SQ03,Shiquanhe,32.50672,79.98289,,6,6
+Tibet-Obs,SQ04,Shiquanhe,32.51126,79.95736,,1,2
+Tibet-Obs,SQ05,Shiquanhe,32.51339,79.92134,,3,3
+Tibet-Obs,SQ06,Shiquanhe,32.50646,79.87763,,5,5
+Tibet-Obs,SQ07,Shiquanhe,32.53219,79.84514,,4,5
+Tibet-Obs,SQ08,Shiquanhe,32.55876,79.83804,,4,4
+Tibet-Obs,SQ09,Shiquanhe,32.45649,80.05259,,1,3
+Tibet-Obs,SQ10,Shiquanhe,32.42553,80.01617,,3,3
+Tibet-Obs,SQ11,Shiquanhe,32.45313,79.97994,,3,4
+Tibet-Obs,SQ12,Shiquanhe,32.46465,79.93502,,1,2
+Tibet-Obs,SQ13,Shiquanhe,32.44804,79.91616,,0,1
+Tibet-Obs,SQ14,Shiquanhe,32.46588,80.167,,4,6
+Tibet-Obs,SQ16,Shiquanhe,32.43996,80.0789,,3,4
+Tibet-Obs,SQ17,Shiquanhe,32.60861,80.06278,,2,2
+Tibet-Obs,SQ18,Shiquanhe,32.63333,80.03972,,1,2
+Tibet-Obs,SQ19,Shiquanhe,32.62528,80.00139,,2,2
+Tibet-Obs,SQ20,Shiquanhe,32.68417,79.91861,,2,2
+Tibet-Obs,SQ21,Shiquanhe,32.74722,79.79694,,1,1

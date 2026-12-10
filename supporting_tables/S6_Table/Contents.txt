@@ -1,0 +1,1 @@
+Matched-date and full-season layer means. The bias is the model value minus the field value. Water content is volume fraction.

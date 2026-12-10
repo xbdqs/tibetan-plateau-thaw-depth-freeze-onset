@@ -1,0 +1,1 @@
+Freeze-onset and near-zero duration errors. Geographic group, threshold, weighting, August and grid-depth sensitivity.
