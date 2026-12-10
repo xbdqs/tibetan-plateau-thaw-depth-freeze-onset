@@ -1,0 +1,431 @@
+{
+  "station_cells": [
+    {
+      "network": "Maqu",
+      "station": "CST01",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 224,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "CST02",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 230,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "CST03",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 223,
+      "grid_lon_index_0b": 1228
+    },
+    {
+      "network": "Maqu",
+      "station": "CST04",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 227,
+      "grid_lon_index_0b": 1221
+    },
+    {
+      "network": "Maqu",
+      "station": "CST05",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 230,
+      "grid_lon_index_0b": 1225
+    },
+    {
+      "network": "Maqu",
+      "station": "NST01",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 224,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "NST02",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 224,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "NST03",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 228,
+      "grid_lon_index_0b": 1232
+    },
+    {
+      "network": "Maqu",
+      "station": "NST04",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 232,
+      "grid_lon_index_0b": 1230
+    },
+    {
+      "network": "Maqu",
+      "station": "NST05",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 231,
+      "grid_lon_index_0b": 1230
+    },
+    {
+      "network": "Maqu",
+      "station": "NST06",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 220,
+      "grid_lon_index_0b": 1237
+    },
+    {
+      "network": "Maqu",
+      "station": "NST07",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 221,
+      "grid_lon_index_0b": 1239
+    },
+    {
+      "network": "Maqu",
+      "station": "NST08",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 221,
+      "grid_lon_index_0b": 1247
+    },
+    {
+      "network": "Maqu",
+      "station": "NST09",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 223,
+      "grid_lon_index_0b": 1245
+    },
+    {
+      "network": "Maqu",
+      "station": "NST10",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 224,
+      "grid_lon_index_0b": 1246
+    },
+    {
+      "network": "Maqu",
+      "station": "NST11",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 230,
+      "grid_lon_index_0b": 1243
+    },
+    {
+      "network": "Maqu",
+      "station": "NST12",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 231,
+      "grid_lon_index_0b": 1243
+    },
+    {
+      "network": "Maqu",
+      "station": "NST13",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 220,
+      "grid_lon_index_0b": 1227
+    },
+    {
+      "network": "Maqu",
+      "station": "NST14",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 223,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "NST15",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 225,
+      "grid_lon_index_0b": 1225
+    },
+    {
+      "network": "Maqu",
+      "station": "NST21",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 224,
+      "grid_lon_index_0b": 1234
+    },
+    {
+      "network": "Maqu",
+      "station": "NST22",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 223,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "NST24",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 221,
+      "grid_lon_index_0b": 1233
+    },
+    {
+      "network": "Maqu",
+      "station": "NST25",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 220,
+      "grid_lon_index_0b": 1229
+    },
+    {
+      "network": "Maqu",
+      "station": "NST31",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 229,
+      "grid_lon_index_0b": 1226
+    },
+    {
+      "network": "Maqu",
+      "station": "NST32",
+      "subnetwork": "Maqu",
+      "grid_lat_index_0b": 231,
+      "grid_lon_index_0b": 1224
+    },
+    {
+      "network": "Naqu",
+      "station": "East",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 299,
+      "grid_lon_index_0b": 926
+    },
+    {
+      "network": "Naqu",
+      "station": "Kema",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 302,
+      "grid_lon_index_0b": 932
+    },
+    {
+      "network": "Naqu",
+      "station": "MS",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 304,
+      "grid_lon_index_0b": 922
+    },
+    {
+      "network": "Naqu",
+      "station": "NQ",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 299,
+      "grid_lon_index_0b": 926
+    },
+    {
+      "network": "Naqu",
+      "station": "NQ01",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 301,
+      "grid_lon_index_0b": 923
+    },
+    {
+      "network": "Naqu",
+      "station": "NQ02",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 301,
+      "grid_lon_index_0b": 923
+    },
+    {
+      "network": "Naqu",
+      "station": "NQ03",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 302,
+      "grid_lon_index_0b": 922
+    },
+    {
+      "network": "Naqu",
+      "station": "NQ04",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 303,
+      "grid_lon_index_0b": 923
+    },
+    {
+      "network": "Naqu",
+      "station": "North",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 299,
+      "grid_lon_index_0b": 925
+    },
+    {
+      "network": "Naqu",
+      "station": "South",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 301,
+      "grid_lon_index_0b": 925
+    },
+    {
+      "network": "Naqu",
+      "station": "West",
+      "subnetwork": "Naqu",
+      "grid_lat_index_0b": 300,
+      "grid_lon_index_0b": 923
+    },
+    {
+      "network": "Ngari",
+      "station": "Ali",
+      "subnetwork": "Ali",
+      "grid_lat_index_0b": 239,
+      "grid_lon_index_0b": 560
+    },
+    {
+      "network": "Ngari",
+      "station": "Ali01",
+      "subnetwork": "Ali",
+      "grid_lat_index_0b": 237,
+      "grid_lon_index_0b": 561
+    },
+    {
+      "network": "Ngari",
+      "station": "Ali02",
+      "subnetwork": "Ali",
+      "grid_lat_index_0b": 237,
+      "grid_lon_index_0b": 557
+    },
+    {
+      "network": "Ngari",
+      "station": "Ali03",
+      "subnetwork": "Ali",
+      "grid_lat_index_0b": 237,
+      "grid_lon_index_0b": 558
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ01",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 266,
+      "grid_lon_index_0b": 570
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ02",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 569
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ03",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 568
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ04",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 567
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ05",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 566
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ06",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 565
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ07",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 265,
+      "grid_lon_index_0b": 564
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ08",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 264,
+      "grid_lon_index_0b": 564
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ09",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 570
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ10",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 268,
+      "grid_lon_index_0b": 569
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ11",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 568
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ12",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 567
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ13",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 566
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ14",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 574
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ16",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 267,
+      "grid_lon_index_0b": 571
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ17",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 262,
+      "grid_lon_index_0b": 570
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ18",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 261,
+      "grid_lon_index_0b": 570
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ19",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 262,
+      "grid_lon_index_0b": 569
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ20",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 260,
+      "grid_lon_index_0b": 566
+    },
+    {
+      "network": "Ngari",
+      "station": "SQ21",
+      "subnetwork": "Shiquanhe",
+      "grid_lat_index_0b": 258,
+      "grid_lon_index_0b": 562
+    }
+  ]
+}
